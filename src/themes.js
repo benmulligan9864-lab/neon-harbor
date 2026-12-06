@@ -1,0 +1,50 @@
+// District themes. Colours are hex; the builder converts to linear RGB.
+export const THEMES = {
+  kabuki: {
+    name: 'Kabuki Slums',
+    walls: [0x5a524c, 0x4a4643, 0x625a50, 0x3f3b3a, 0x6b5f55],
+    trim: 0x2b2826,
+    metalWalls: false,
+    neon: [0xff2fa8, 0xffb347, 0xff3b3b, 0xff7ad9, 0xffd23f],
+    windows: [0xffb35c, 0xffd28a, 0xff8f4a, 0xff5fbf],
+    litChance: 0.55,
+    signChance: 0.32,
+    roof: 0x3a3634,
+  },
+  japantown: {
+    name: 'Japantown',
+    walls: [0x3b2a2a, 0x4a3328, 0x2f2a33, 0x553a2e],
+    trim: 0x1c1416,
+    metalWalls: false,
+    neon: [0xff4d6d, 0xff9ec4, 0xffcf5a, 0x7affd4, 0xff2fa8],
+    windows: [0xffe2b0, 0xffc98a, 0xffd9c2],
+    litChance: 0.65,
+    signChance: 0.4,
+    roof: 0x2a1d24,
+    roofTile: 0x3d1820,
+  },
+  corpo: {
+    name: 'Corpo Plaza',
+    walls: [0x0d1118, 0x0b0e14, 0x121824, 0x0a0c12],
+    trim: 0x16181d,
+    metalWalls: true,
+    neon: [0x00e5ff, 0xffcc4d, 0x4dd2ff, 0xffe28a],
+    windows: [0x3fc8ff, 0x7fdcff, 0xffd27a, 0x2a6aff],
+    litChance: 0.45,
+    signChance: 0.08,
+    roof: 0x15181e,
+  },
+  industrial: {
+    name: 'Watson Industrial',
+    walls: [0x7a3b22, 0x2f4a5c, 0x6a5a26, 0x3d5a3a, 0x8a4a1c, 0x5c2e2e],
+    trim: 0x242322,
+    metalWalls: false,
+    neon: [0xff7a1a, 0xffd400, 0xff3b2f, 0x38ffb0],
+    windows: [0xffb050, 0xffd27a],
+    litChance: 0.3,
+    signChance: 0.12,
+    roof: 0x2e2c2a,
+  },
+};
+
+export const THEME_KEYS = Object.keys(THEMES);

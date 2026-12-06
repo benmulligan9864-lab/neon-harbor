@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neon Harbor</title>
+  <meta name="description" content="A tiny cyberpunk city-building toy. Click the water to build." />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div id="hud">
+    <header class="panel top-left">
+      <h1>NEON<span>//</span>HARBOR</h1>
+      <p class="help">
+        <b>Left-click</b> build &nbsp;·&nbsp; <b>Right-click</b> demolish<br />
+        <b>Drag</b> orbit &nbsp;·&nbsp; <b>Right-drag</b> pan &nbsp;·&nbsp; <b>Wheel</b> zoom<br />
+        <b>1–4</b> district &nbsp;·&nbsp; <b>T</b> time &nbsp;·&nbsp; <b>M</b> audio &nbsp;·&nbsp; <b>H</b> hide HUD
+      </p>
+      <div class="stats"><span id="stat-blocks">0</span> blocks · <span id="stat-fps">--</span> fps</div>
+    </header>
+
+    <div class="panel top-right">
+      <div class="group" id="time-buttons">
+        <button data-time="midnight" class="active">Midnight Rain</button>
+        <button data-time="sunset">Toxic Sunset</button>
+        <button data-time="noon">Overcast Noon</button>
+      </div>
+      <div class="group">
+        <button id="btn-audio" title="Ambient synth + rain (M)">♪ Audio: off</button>
+        <button id="btn-random" title="Generate a random city">Generate</button>
+        <button id="btn-clear" title="Demolish everything">Clear</button>
+        <button id="btn-hide" title="Hide HUD for screenshots (H)">Hide HUD</button>
+      </div>
+    </div>
+
+    <nav class="palette" id="palette">
+      <button data-theme="kabuki" class="active"><i style="--a:#ffb347;--b:#ff2fa8"></i><span>Kabuki Slums</span><kbd>1</kbd></button>
+      <button data-theme="japantown"><i style="--a:#ff4d6d;--b:#ffc2d9"></i><span>Japantown</span><kbd>2</kbd></button>
+      <button data-theme="corpo"><i style="--a:#00e5ff;--b:#ffcc4d"></i><span>Corpo Plaza</span><kbd>3</kbd></button>
+      <button data-theme="industrial"><i style="--a:#ff7a1a;--b:#ffd400"></i><span>Watson Industrial</span><kbd>4</kbd></button>
+    </nav>
+  </div>
+
+  <button id="btn-show" hidden>Show HUD</button>
+  <div id="boot">BOOTING NEURAL GRID…</div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

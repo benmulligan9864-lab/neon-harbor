@@ -1,0 +1,12 @@
+{
+  "name": "neon-harbor",
+  "version": "1.0.0",
+  "description": "Browser-based 3D cyberpunk city-building toy (Three.js, no build step).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 5173",
+    "start": "npx --yes http-server -p 5173 -c-1 ."
+  },
+  "license": "MIT"
+}
